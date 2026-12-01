@@ -2,7 +2,6 @@
 import java.util.*;
 
 // Cre by ManhNTzz
-
 public class Main {
 
     private static boolean check(String s) {
